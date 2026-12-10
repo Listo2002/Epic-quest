@@ -1,0 +1,171 @@
+# Epic Quest - Historia 2: Disharmony
+# Formato: marcadores @CLAVE; @RESPUESTA admite alternativas con |
+@TITULO
+Disharmony
+@PROLOGO
+Me encuentro en el año 3069, en Disharmony, una de las principales capitales. Disharmony es una megalópolis donde reinan la discordia, el caos y la pobreza, pero sigue siendo atractiva porque se promete que se realizarán tus sueños y conseguirás poder, aunque sea una mentira para atraer a más desgraciados.
+
+Yo también vine aquí en busca de poder, pero por ahora me basta con sobrevivir. Un mercader se me acerca con intención de ayudarme. Al principio me puse a la defensiva, hasta que me fijé en que era ciego, lo que hacía parecer que sus intenciones eran buenas, y decidí escucharle:
+—Ciego mercader: Muchacho, no sabes dónde te has metido. Esto es la cuna del dolor y el odio, donde siempre es de noche pero no se descansa, donde las paredes te observan. Si vuestra intención es escapar, soy el único que dispone de ese conocimiento, pero os aviso: esto es como un laberito y estamos en la casilla de salida.
+
+El ciego, sin decir nada, comenzó a andar y yo, ciegamente, decidí seguirle.
+
+@PRUEBA 1
+Tras caminar durante horas llegamos a un lugar de paredes pegajosas, insectos que se multiplican y sombras tenebrosas. De repente el ciego se paró en seco, percibí un olor a gas y, sin saber de dónde, nos encerraron en un cubo de unos 4 metros de ancho y de largo.
+—Ciego mercader: Parece que estamos en muy serios problemas.
+
+Nos encerraron en el cubo con el virus. Al cabo de un minuto, el virus se divide en dos. Y un minuto después, cada uno de esos dos virus se divide otra vez. Ahora son cuatro. A ese ritmo, un solo virus llena el cubo entero exactamente en una hora.
+Sabiendo esto, ¿cuántos minutos tardaría en llenarse el cubo si empezaras con dos virus?
+@RESPUESTA
+59|59 minutos
+@PISTA
+Empezar con dos virus es como empezar con uno un minuto más tarde en su duplicación.
+@OBJETO
+Mascarilla antigás
+@EXITO
+Por suerte conseguimos escapar de ahí con vida.
+
+@PRUEBA 2
+Algo que me preocupaba era la escasez de comida. Nos dirigimos a una tienda que parecía un refugio antibombas y, a pocos metros de entrar, vimos salir corriendo a un tipo lanzando balazos. Me sonaba su cara: aparecía en carteles de «SE BUSCA» repartidos por la ciudad. No fue difícil atraparle, y la recompensa nos venía de perlas.
+
+Cuando nos acercamos a un puesto de noticias donde salen las personas buscadas, nos fijamos en que dos comisarías ofrecían recompensas distintas por él. ¿Para cuál sería más rentable entregarlo? Responde A o B.
+
+La comisaría A te suministrará 100 bolsas de suministros y al año te lo subirá a 20 más.
+La comisaría B te suministrará 50 bolsas cada seis meses y te subirá 5 bolsas cada seis meses.
+@RESPUESTA
+B|comisaria B|la B
+@PISTA
+Compara lo acumulado año a año: A da 100 el primer año y 120 el segundo. B da 50+55 el primer año y 60+65 el segundo. ¿Quién va por delante?
+@OBJETO
+Cartel de «Se busca»
+@EXITO
+Al acercarnos, vimos que ambas comisarías habían sido saqueadas, así que dejamos libre al fugitivo a cambio de todos los recursos que había conseguido.
+
+@PRUEBA 3
+Seguimos nuestro camino y llegamos a una zona residencial bien iluminada. Una abuela inocente se nos acercó preocupada, pidiéndonos ayuda para saber cuál de los cinco niños no miente, para así saber quién le había robado en casa.
+
+Cinco niños sospechosos son interrogados y estas son sus declaraciones:
+A: «Uno de nosotros cinco miente».
+B: «Dos de nosotros cinco mienten».
+C: «Conozco a mis amigos y sé que tres están mintiendo».
+D: «No escuches ni una palabra de lo que dicen. De nosotros cinco, cuatro mienten».
+E: «¡Los cinco somos unos mentirosos!»
+
+¿Quién dice la verdad? Responde con su letra.
+@RESPUESTA
+D
+@PISTA
+Si cuatro mienten, solo uno dice la verdad: el que afirma que cuatro mienten. Comprueba que las demás afirmaciones serían falsas.
+@OBJETO
+Llave de la zona residencial
+@EXITO
+Después de ayudar a la vieja, salió corriendo: todo había sido una estrategia para robarnos los pocos suministros que nos quedaban.
+
+@PRUEBA 4
+Al salir de la zona residencial, unos motoristas con máscaras nos secuestraron y nos llevaron a una boca de metro abandonada. Eran amigos del señor al que atrapamos y querían venganza, pero nos dieron una oportunidad de escapar si resolvíamos un acertijo:
+
+Si tres bandidos entran a un bar y dejan sus armas, idénticas, en el armero, ¿qué probabilidad hay de que solo dos de los bandidos se vayan a casa con su propia arma, la misma que han dejado en el armero? Indícalo de forma numérica.
+@RESPUESTA
+0|cero
+@PISTA
+Si dos se llevan su arma, la tercera que queda solo puede ser del tercero.
+@OBJETO
+Arma recuperada
+@EXITO
+El capataz de la banda nos felicitó por acertar, pero antes de acabar la frase le dieron un aviso de bomba y nos pidió ayuda a cambio de un favor.
+
+@PRUEBA 5
+Nos llevó al lugar de la acción, donde había una guerra entre dos bandas, y me dijo que desactivara el explosivo. En la bomba había un reloj y una nota con una pista:
+
+Un reloj analógico normal tiene dos manecillas; la más larga se mueve más rápido. Suponiendo que este reloj funciona bien, ¿cuántas veces se cruzarán las manecillas entre las doce del mediodía y las doce de la noche?
+@RESPUESTA
+10|diez
+@PISTA
+La manecilla larga da 12 vueltas y la corta 1: la larga adelanta a la corta 11 veces en 12 horas, pero el cruce de las 12 en punto no cuenta como «entre».
+@OBJETO
+Reloj desactivado
+@EXITO
+—Uff, por los pelos. ¡Habéis conseguido desactivarla! ¡Ahora salid corriendo de aquí!
+
+@PRUEBA 6
+El ciego me avisó de que para la siguiente parte tendríamos que ir disfrazados, porque pasaríamos por un lugar lleno de bestias salvajes. Para conseguir los disfraces nos acercamos a un viejo mercader muy loco, obsesionado durante años con un acertijo. Nos daba los trajes si pagábamos 5000 créditos o adivinábamos el acertijo, y elegimos el acertijo.
+
+—Mercader loco: Vuestra opción fue el acertijo. Si falláis, moriréis. El acertijo dice así:
+Un padre y su hijo están pasando la tarde juntos. En un momento dado, el padre le cuenta a su hijo: «¿Sabes, hijo? Hubo un momento en que yo tenía el doble de la edad de tu madre. Por supuesto, al año siguiente, solo tenía la edad de tu madre más la mitad, pero ¿no te parece asombroso?»
+Si el padre tiene 105 años, ¿cuántos años tiene la madre?
+@RESPUESTA
+104|104 años
+@PISTA
+Si la diferencia de edad es d, hubo un momento en que el padre tenía 2x y la madre x, con x = d. Al año siguiente... plantea las dos ecuaciones y busca una diferencia pequeña.
+@OBJETO
+Disfraz de bestia
+@EXITO
+Al acertar, el mercader nos dio la ropa y pudimos pasar la zona de peligro sin problema.
+
+@PRUEBA 7
+Llegamos a una zona árida con muros de humo: se realizaban carreras de coches, con un premio de agua y suministros para quien acertara una prueba. Decidimos participar.
+
+Estas son las vueltas que pueden correr tres coches en un minuto:
+Coche A: 2 vueltas.
+Coche B: 3 vueltas.
+Coche C: 4 vueltas.
+Los vehículos se colocan en la línea de salida y empiezan a correr en la misma dirección. ¿Cuántos minutos pasarán antes de que los tres corredores se alineen de nuevo en la línea de salida?
+@RESPUESTA
+1|1 minuto|un minuto
+@PISTA
+Cada coche vuelve a la salida en fracciones de minuto: 1/2, 1/3 y 1/4. Busca el primer instante común.
+@OBJETO
+Trofeo de carreras
+@EXITO
+Salió todo a pedir de boca y nos llevamos el premio: suministros y agua.
+
+@PRUEBA 8
+Al llegar a la sala del premio nos encontramos frente a 7 cajas, cada una con la inicial de los días de la semana. La puerta se cerró y, por un megáfono, el presentador nos dijo que era una trampa: 6 de las 7 cajas eran una bomba y teníamos que elegir la correcta. Como decía ser muy amable, nos dio una pista:
+
+«Aunque estamos permanentemente sometidos al paso del tiempo, a veces nos cuesta pensar en cómo transcurre. Si dos días después de ayer es domingo, ¿qué día fue dos días antes de mañana?» Responde con la inicial del día.
+@RESPUESTA
+V|viernes
+@PISTA
+Si dos días después de ayer es domingo, hoy es sábado. Dos días antes de mañana es ayer.
+@OBJETO
+Caja del premio
+@EXITO
+Conseguimos salir de ahí con la recompensa y con vida, y nos dirigimos al final de nuestro trayecto.
+
+@PRUEBA 9
+Llegamos a una muralla de unos 50 metros, hecha de metal. En su puerta había que introducir un código de 4 dígitos, y en la pared unas siluetas que el ciego descifró con el tacto:
+
+A, B, C y D son cifras de un solo dígito. Todas forman parte de estas ecuaciones:
+A + C = D
+A x B = C
+C - B = B
+A x 4 = D
+Encuentra los valores de A, B, C y D e indica la solución con una cifra de cuatro dígitos: ABCD.
+@RESPUESTA
+2368
+@PISTA
+De A x 4 = D y A + C = D sale C = 3A. De C - B = B sale C = 2B. Prueba A = 2.
+@OBJETO
+Código de la muralla
+@EXITO
+La puerta se abrió... y noté un golpe muy fuerte en la cabeza que me dejó inconsciente.
+
+@PRUEBA 10
+Desperté atado a una silla y comprendí que el ciego estaba detrás de todo.
+—Ciego mercader: Al fin lo he conseguido. Todo esto era un plan para acceder a mi cámara, donde me habían arrebatado todo. Yo solo te he utilizado, pero no te lo tomes personal: esto son negocios.
+
+Me empujó a un agujero hondo; al caer se desataron las cuerdas y pude correr, pero caí en una trampa y empezaron a descender unos pinchos del techo. En el agujero había tres garrafas: una de 8 litros llena y dos vacías, una de 3 y otra de 5. La de 8 y la de 5 están en una balanza.
+
+El objetivo es repartir los 8 litros de agua de manera que tanto la garrafa de 5 litros como la de 8 contengan exactamente 4 litros cada una. ¿Cuál sería el número mínimo de intentos (trasvases)?
+@RESPUESTA
+7|siete
+@PISTA
+Clásico problema de trasvases: 8→5, 5→3, 3→8, 5→3, 8→5, 5→3, 3→8. Cuenta los movimientos.
+@OBJETO
+Garrafa equilibrada
+@EXITO
+Al equilibrar la balanza se abrió una compuerta, los pinchos pararon y salí corriendo con el ciego tras de mí.
+
+@FINAL
+Corrí con todas mis fuerzas, esquivé los obstáculos y salimos de la muralla, accediendo al exterior, fuera de Disharmony. Una pequeña sonrisa se me puso como expresión facial, pero eso hizo que me distrajera y el ciego me atrapara. Sacó un cuchillo y, en el momento en que iba a clavármelo en el pecho, alguien le metió un balazo: era el capataz, que me debía un favor y apareció como un héroe.
+—Capataz: Ahora estamos en paz. FIN

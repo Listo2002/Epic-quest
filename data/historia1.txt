@@ -1,0 +1,135 @@
+# Epic Quest - Historia 1: La caída de Roma
+# Formato: marcadores @CLAVE; @RESPUESTA admite alternativas con |
+@TITULO
+La caída de Roma
+@PROLOGO
+Año 490 d. C. Tras la caída del Imperio Romano de Occidente en el 476 d. C., a causa del asesinato del último emperador, Julio Nepote, el mundo se volvió un caos. Los pueblos bárbaros invadieron los territorios romanos, los caminos se llenaron de bestias y el hambre y las enfermedades segaban aún más vidas.
+
+Nos situamos en un pequeño pueblo de Hispania, en la provincia de Lusitania. Debes llevar un mensaje a Roma, último refugio de la civilización occidental, atravesando las peligrosas tierras del oeste y los Pirineos, hogar de la legendaria tribu de los tlictamidos.
+
+De camino divisas, reposando en las sombras de una pequeña arboleda, a un grupo de legionarios con el estandarte de tu legión. Su jefe es tu camarada Luciano, que ordena formar a sus soldados al verte llegar.
+—Luciano: ¡Es el Decurión! ¡En formación, legionarios!
+—Decurión: Ave, Luciano. Supongo que esto es lo que queda de nuestra gran legión... Parece que los dioses no quieren que mi misión se lleve a cabo.
+—Luciano: Mi Decurión, estos soldados han sobrevivido a nobles y legendarias batallas. Con honor y valentía servirán hasta el fin de sus días a Roma. Comandadnos, y os escoltaremos hacia el mismo inframundo si fuera necesario.
+
+El grupo, de nuevo unido, se pone en marcha hacia su destino.
+
+@PRUEBA 1
+Tras un largo viaje llegáis a la ladera de los Pirineos. Al avanzar por el sendero os rodea un grupo de bárbaros godos, pero uno de sus guerreros decide dejaros pasar si le ayudáis con un problema:
+
+«En nuestra tribu tenemos tres líderes elegidos según su fuerza, pero para evitar disputas se otorga mayor poder al de mayor edad, y menos al de menor edad. No sabemos sus edades, pero sí que Hernán tiene el doble de años que Bertolfo, que Hernán dentro de tres años tendrá la misma edad que las edades de Bertolfo dentro de cinco años y Dagoberto ahora juntas. Ah, y Bertolfo nació veinte años antes que yo, que tengo 48.
+¿Puedes decirme cuál será el poder de cada uno, teniendo en cuenta que el primero es el mayor? Responde con los tres nombres seguidos, sin espacios. Ejemplo: PrimeroSegundoTercero»
+@RESPUESTA
+DagobertoHernanBertolfo
+@PISTA
+Bertolfo tiene 48 + 20 = 68 años. Hernán, el doble. Dagoberto sale de la segunda igualdad.
+@OBJETO
+Paso franco de los godos
+@EXITO
+Los guerreros, asombrados por tu ingenio, cumplen su parte del trato y os abren el paso.
+
+@PRUEBA 2
+El camino se estrecha entre grandes muros de roca y termina en una pared imposible de escalar. A un lado, dos hombres usan una pequeña estructura elevadora para subir objetos, y discuten. Te acercas a ayudarles:
+
+«Dos hombres llevan cajas desde el suelo a la cima. El hombre pequeño puede llevar dos cajas a la vez y tarda dos minutos en ascender por el elevador. El hombre grande solo puede llevar una caja a la vez, porque el elevador no aguantaría más peso, pero tarda 30 segundos en realizar la subida.
+Cada uno tarda en bajar lo mismo que en subir, y las cajas no pueden ir solas, porque el sistema se atasca y solo se puede arreglar desde la plataforma. Si hay 8 cajas en total, ¿cuántos minutos tardarán en subirlas? Ten en cuenta que en cada viaje se tienen que alternar para descansar».
+@RESPUESTA
+13|13 minutos
+@PISTA
+Alterna los viajes: pequeño (2 cajas), grande (1), pequeño (2), grande (1)... Cuenta subidas y bajadas; el último no necesita bajar.
+@OBJETO
+Cuerda del elevador
+@EXITO
+Logras deducir el tiempo y les convences de que dejaros usar el elevador no retrasará su entrega. A cambio de un poco de comida, os ayudan en la ascensión.
+
+@PRUEBA 3
+Al llegar a la cima ves un puente colgante custodiado por los tlictamidos. Es la única opción: te armas de valor y entras en su aldea dejando a tus tropas a la espera. Los guardias te llevan ante el líder, que escucha tu petición y te propone un problema:
+
+«Seis guerreros de mi tribu se han sentado a la mesa para cenar, numerados del 1 al 6. El 1 es el de mayor rango y el 6, el de menor. Cada uno tiende a pelearse con el directamente mayor y menor que él, así que no puede sentarse a su lado. Además, los guerreros 3 y 5 discutieron el otro día y se niegan a sentarse juntos. El guerrero 1 ya se ha sentado. ¿Puedes sentarlos de forma que se mantenga la paz? Responde como en el ejemplo: 1,2,3,4,5,6»
+@RESPUESTA
+1,3,6,4,2,5
+@PISTA
+Junto al 1 solo pueden ir el 3, el 4 o el 5. Prueba a empezar 1, 3, 6...
+@OBJETO
+Salvoconducto tlictamido
+@EXITO
+El líder reconoce tu intelecto y os permite pasar por el puente con la condición de que limpiéis la imagen de su pueblo. En unos días atravesáis los Pirineos, agotados, y decidís descansar en una extraña taberna medio oculta en la niebla.
+
+@PRUEBA 4
+La taberna es el hogar del espíritu de un antiguo druida que, tras leeros la mente, decide ayudaros con magia de teletransporte si demostráis merecer su poder:
+
+«En la taberna hay 22 velas encendidas. Una ráfaga de viento apaga dos. Al cabo de un rato se apaga otra. Para asegurarte de que no se apaga ninguna más, cierras la ventana. El viento no apagará más velas. ¿Cuántas velas te quedan al final?»
+@RESPUESTA
+3|tres
+@PISTA
+Las velas encendidas se consumen enteras. Solo quedan las que el viento apagó.
+@OBJETO
+Vela del druida
+@EXITO
+El druida, sorprendido de que no hayas caído en su trampa, accede a teletransportaros a la capital.
+
+@PRUEBA 5
+Al terminar el hechizo estáis ante una devastada y humeante Roma, con el estandarte de la legión demoníaca en lo más alto. Dolidos, aceptáis la caída de la ciudad y os dirigís a la costa este para embarcar hacia Constantinopla, pero el hechizo os ha dejado sin apenas energías. Un agricultor con su carreta se compromete a llevaros y, durante el viaje, te cuenta un problema personal:
+
+«Rómulo y Remo, mis hijos, van a sembrar flores para los dioses en un terreno de 4 hectáreas dividido por la mitad. Remo empieza por el este y Rómulo por el oeste. Rómulo ara la tierra a un ritmo de 20 minutos por hectárea. Remo tarda 40 minutos, pero siembra tres veces más rápido que Rómulo. Si se pagan 100 denarios por la siembra de un terreno de 4 hectáreas, ¿qué cantidad le correspondería a Remo?»
+@RESPUESTA
+50|50 denarios
+@PISTA
+Calcula el trabajo total de cada uno: arar más sembrar. Si el trabajo es el mismo, el reparto es a partes iguales.
+@OBJETO
+Denario de la suerte
+@EXITO
+El agricultor se relaja y os deja en el puerto. Como agradecimiento, habla con un capitán conocido para que os deje subir a su barco gratis, pero el capitán quiere asegurarse de que eres un líder romano.
+
+@PRUEBA 6
+«Hay 15 legionarios atrapados a bordo de una galera que se hundirá exactamente dentro de 20 minutos. Hay una isla cerca y un bote indestructible con capacidad para cinco personas. Llegar nadando está descartado: el mar está cubierto de brea ardiendo. Si un viaje de ida y vuelta a la isla lleva nueve minutos, ¿cuántos legionarios vivirán para ver tierra firme?»
+@RESPUESTA
+10|diez
+@PISTA
+El bote lleva 5, vuelve 1 remando... ¿Cuántos viajes completos caben en 20 minutos y cuántos quedan en la isla tras el último?
+@OBJETO
+Remo del capitán
+@EXITO
+Ni siquiera los dioses pueden salvar a todo el mundo. El capitán confirma que su amigo decía la verdad y os deja subir.
+
+@PRUEBA 7
+Durante la travesía, un comerciante se compromete a guiaros hasta Constantinopla si resuelves su acertijo; si fallas, tendrás que pagarle, y sabes que no podrías pagar. Aceptas.
+
+El hombre saca un dado y empieza a tirarlo sobre una mesa. Cada vez que sale I, dice 15; cada vez que sale VI, dice 20. Al final lanza el dado y sale III. ¿Cuál es el número que hay que decir?
+@RESPUESTA
+17|diecisiete
+@PISTA
+Pasa los números romanos a cifras y mira qué operación convierte 1 en 15 y 6 en 20.
+@OBJETO
+Dado del comerciante
+@EXITO
+Era un truco que había usado en múltiples tratos y eras de los pocos que se habían dado cuenta. El comerciante, satisfecho, os lleva a las puertas de la gran capital de Oriente.
+
+@PRUEBA 8
+Al entrar en la ciudad os dirigís al palacio del rey bizantino, pero un guardia os impide pasar por seguridad. Le muestras la carta y te responde que fue entregada a un soldado de gran intelecto, que no tendrá problemas en resolver este problema:
+
+«Siete lunas después de hace 70 lunas fue domingo. Entonces, ¿qué día será siete lunas antes de dentro de 70 lunas? Ten en cuenta que cada día la luna es algo distinta de la anterior».
+@RESPUESTA
+domingo
+@PISTA
+«Hace 70 lunas» y «dentro de 70 lunas» distan 140 días, un número exacto de semanas. Los dos desplazamientos de siete lunas se cancelan.
+@OBJETO
+Sello del guardia
+@EXITO
+—Sin duda eres el emisario —afirma el guardia mientras te lleva ante el rey. Este abre el manuscrito y te informa de que, según un gran mago de Britania, la única esperanza es convencer a Plutón, dios de la muerte, de que cree una barrera en las fronteras del territorio. Tú y tus tropas os ofrecéis voluntarios.
+
+@PRUEBA 9
+El rey os lleva a las mismísimas puertas del inframundo. Plutón, interesado por vuestras hazañas, te da una oportunidad mediante una temible prueba:
+
+«Un antiguo rey griego acordó con Plutón que, a cambio de la inmortalidad, cumpliría siempre sus peticiones. Cada día de la semana, el rey tendría que poner en la puerta de su casa un amuleto determinado para evitar que su alma cayera al inframundo. Para saber cuál era el de cada día, tenía que pedir a Plutón que lo marcase, pero debía pedirlo el mínimo número de veces posible, porque cada vez el dios lanzaría unos dados y, si salía el número I, se llevaría su alma. ¿Cuántos amuletos tendrá que pedir que le marque Plutón para saber siempre cuál poner, teniendo en cuenta que siempre va a saber cuál es el primero?»
+@RESPUESTA
+5|cinco
+@PISTA
+Son 7 amuletos y el primero ya lo conoce. No hace falta marcarlos todos: el último se deduce por descarte, y otro más también.
+@OBJETO
+Amuleto de Plutón
+@EXITO
+El dios, decepcionado, acepta la derrota y levanta la prometida barrera, protegiendo temporalmente los últimos refugios romanos.
+
+@FINAL
+Tras esta gran victoria, recibiste todo tipo de homenajes y pudiste retirarte a una villa a las afueras de la ciudad, donde trabajarás la tierra en paz junto a tus tropas hasta el final de tus días. FIN

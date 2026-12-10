@@ -1,0 +1,5 @@
+*.o
+epic-quest
+epic-quest.exe
+build/
+epic-quest.save
